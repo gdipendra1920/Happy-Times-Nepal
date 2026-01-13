@@ -13,7 +13,7 @@ import Checkout from "./components/Cart/Checkout";
 import OrderConformationPage from "./components/Products/OrderConformationPage";
 import OrderDetailsPage from "./pages/OrderDetailsPage";
 import MyOrderpage from "./pages/MyOrderpage";
-import AdminLayout from "./components/Admin/AdminLayOut";
+import AdminLayout from "./components/Admin/AdminLayout";
 import AdminHomePage from "./pages/AdminHomePage";
 import UserManagement from "./components/Admin/UserManagement";
 import ProductManagement from "./components/Admin/ProductManagement";
